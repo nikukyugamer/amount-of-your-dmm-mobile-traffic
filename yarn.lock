@@ -10,10 +10,10 @@
     "@jridgewell/gen-mapping" "^0.3.5"
     "@jridgewell/trace-mapping" "^0.3.24"
 
-"@babel/cli@8.1.4":
-  version "8.1.4"
-  resolved "https://registry.yarnpkg.com/@babel/cli/-/cli-8.1.4.tgz#edbc0e19dc63325fc42a3fcabac0f679d4a7dbf2"
-  integrity sha512-BrOkNZGcBQ6LZ8kRBkcHOBoZmdqC5GqxwTmlcdITvuK+LDe7Xh52/MTivDcLQxMzD1XIA8GHpIpjJufWUt6NrQ==
+"@babel/cli@8.1.5":
+  version "8.1.5"
+  resolved "https://registry.yarnpkg.com/@babel/cli/-/cli-8.1.5.tgz#fe31f214b5f96c84939d7182844961acaa424d4e"
+  integrity sha512-DLWpeXEkD9/yewr3eAwFoOYzM+/fOmsKYAy09mxOmaCShUXn72oohw2VF2sL8L+ipNCPNOjqQfVsM9Y4RvDWeQ==
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.31"
     chokidar "^5.0.0"
