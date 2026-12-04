@@ -21,7 +21,7 @@
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
     "babel-jest": "30.5.2",
-    "dotenv-webpack": "9.0.0",
+    "dotenv-webpack": "10.0.0",
     "jest": "30.5.2",
     "jest-puppeteer": "11.0.0",
     "nyc": "18.0.0",
